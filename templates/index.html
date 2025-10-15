@@ -1,0 +1,429 @@
+<!-- templates/index.html -->
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-background">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </div>
+    <div class="hero-content" data-aos="fade-up">
+        <h1 class="hero-title">Ingliz Tilini <span class="highlight">Internation</span> bilan O'rganing</h1>
+        <p class="hero-subtitle">Xalqaro standartlarga mos keladigan eng zamonaviy o'quv dasturlari va tajribali o'qituvchilar</p>
+        <div class="hero-buttons">
+            <a href="#courses" class="cta-button primary">Kurslarni Ko'rish</a>
+            <a href="#contact" class="cta-button secondary">Bepul Konsultatsiya</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <h3>1000+</h3>
+                <p>Bitiruvchilar</p>
+            </div>
+            <div class="stat">
+                <h3>5+</h3>
+                <p>Yillik Tajriba</p>
+            </div>
+            <div class="stat">
+                <h3>98%</h3>
+                <p>Muvaffaqiyat Darajasi</p>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <div class="mouse">
+            <div class="wheel"></div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <div class="about-content">
+            <div class="about-text" data-aos="fade-right">
+                <h2 class="section-title">Biz Haqimizda</h2>
+                <p class="section-subtitle">Internation - ingliz tilini o'rganish uchun etakchi o'quv markazi</p>
+                
+                <div class="about-features">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Malakali O'qituvchilar</h4>
+                            <p>Xalqaro sertifikatga ega tajribali o'qituvchilar</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Zamonaviy Dastur</h4>
+                            <p>Eng so'nggi o'quv metodlari va materiallari</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Individual Yondashuv</h4>
+                            <p>Har bir o'quvchi ehtiyojiga moslashtirilgan dastur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-mission">
+                    <h3>Bizning Maqsadimiz</h3>
+                    <p>Har bir o'quvchiga sifatli ta'lim berish va ularning chet tilini o'rganishdagi orzularini amalga oshirishga yordam berish.</p>
+                </div>
+            </div>
+            <div class="about-image" data-aos="fade-left">
+                <div class="image-container">
+                    <img src="https://inter-nation.uz/_next/image?url=%2Fbranches%2Fsamarqand1.webp&w=1080&q=75" alt="Internation o'quv markazi" class="main-image">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-certificate"></i>
+                        <span>Xalqaro Sertifikat</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-award"></i>
+                        <span>Eng Yaxshi Markaz</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="features">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Nima Uchun Aynan Biz?</h2>
+            <p class="section-subtitle">Bizning afzalliklarimiz</p>
+        </div>
+        
+        <div class="features-grid">
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="feature-card-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>Zamonaviy Texnologiyalar</h3>
+                <p>Interaktiv darslar, onlayn platforma va zamonaviy o'quv vositalari</p>
+                <div class="feature-wave"></div>
+            </div>
+            
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="feature-card-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Tez Natijalar</h3>
+                <p>Maxsus metodika bilan qisqa muddatda yuqori natijalarga erishing</p>
+                <div class="feature-wave"></div>
+            </div>
+            
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="feature-card-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <h3>Amaliy Mashg'ulotlar</h3>
+                <p>Ko'p miqdordagi suhbat mashqlari va real vaziyatlarda qo'llash</p>
+                <div class="feature-wave"></div>
+            </div>
+            
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="400">
+                <div class="feature-card-icon">
+                    <i class="fas fa-user-friends"></i>
+                </div>
+                <h3>Kichik Guruhlar</h3>
+                <p>Har bir o'quvchiga individual e'tibor berish imkoniyati</p>
+                <div class="feature-wave"></div>
+            </div>
+            
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="500">
+                <div class="feature-card-icon">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <h3>Xalqaro Sertifikat</h3>
+                <p>Xalqaro miqyosda tan olingan bitiruv sertifikati</p>
+                <div class="feature-wave"></div>
+            </div>
+            
+            <div class="feature-card" data-aos="zoom-in" data-aos-delay="600">
+                <div class="feature-card-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3>Moslashuvchan Jadval</h3>
+                <p>Ish vaqtingizga moslashtirilgan dars jadvallari</p>
+                <div class="feature-wave"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Courses Section -->
+<section id="courses" class="courses">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Bizning Kurslar</h2>
+            <p class="section-subtitle">Har qanday daraja va ehtiyoj uchun mo'ljallangan kurslar</p>
+        </div>
+        
+        <div class="courses-filter" data-aos="fade-up">
+            <button class="filter-btn active" data-filter="all">Hammasi</button>
+            <button class="filter-btn" data-filter="beginner">Boshlang'ich</button>
+            <button class="filter-btn" data-filter="intermediate">O'rta</button>
+            <button class="filter-btn" data-filter="advanced">Yuqori</button>
+        </div>
+        
+        <div class="courses-grid">
+            {% for course in courses %}
+            <div class="course-card" data-aos="flip-up" data-level="{{ course.level }}">
+                <div class="course-image">
+                    <img src="https://inter-nation.uz/_next/image?url=%2Fbranches%2Fsamarqand1.webp&w=1080&q=75" alt="{{ course.title }}">
+                    <div class="course-level {{ course.level }}">{{ course.get_level_display }}</div>
+                </div>
+                <div class="course-content">
+                    <h3>{{ course.title }}</h3>
+                    <p>{{ course.description }}</p>
+                    <div class="course-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>{{ course.duration }}</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-users"></i>
+                            <span>8-10 kishi</span>
+                        </div>
+                    </div>
+                    <div class="course-price">
+                        <span class="price">{{ course.price }} so'm</span>
+                        <span class="period">/ oyiga</span>
+                    </div>
+                    <button class="enroll-btn" data-course="{{ course.title }}">
+                        Ro'yxatdan O'tish
+                    </button>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        
+        <div class="courses-cta" data-aos="zoom-in">
+            <h3>O'zingizga mos kursni topolmadingizmi?</h3>
+            <p>Biz sizga individual dastur tayyorlaymiz</p>
+            <a href="#contact" class="cta-button primary">Maslahat Olish</a>
+        </div>
+    </div>
+</section>
+
+<!-- Feedbacks Section -->
+<section id="feedbacks" class="feedbacks">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">O'quvchilarimiz Fikrlari</h2>
+            <p class="section-subtitle">Bitiruvchilarimizning tajribalari</p>
+        </div>
+        
+        <div class="feedbacks-slider">
+            <div class="slider-container">
+                {% for feedback in feedbacks %}
+                <div class="feedback-card" data-aos="fade-up" data-aos-delay="{{ forloop.counter0|add:100 }}">
+                    <div class="feedback-header">
+                        <div class="user-avatar">
+                            <img src="https://inter-nation.uz/_next/image?url=%2Fbranches%2Fsamarqand1.webp&w=1080&q=75" alt="{{ feedback.name }}">
+                        </div>
+                        <div class="user-info">
+                            <h4>{{ feedback.name }}</h4>
+                            <span>{{ feedback.course }}</span>
+                        </div>
+                        <div class="rating">
+                            {% for i in "12345" %}
+                                {% if forloop.counter <= feedback.rating %}
+                                    <i class="fas fa-star"></i>
+                                {% else %}
+                                    <i class="far fa-star"></i>
+                                {% endif %}
+                            {% endfor %}
+                        </div>
+                    </div>
+                    <div class="feedback-content">
+                        <p>"{{ feedback.comment }}"</p>
+                    </div>
+                    <div class="feedback-date">
+                        {{ feedback.created_at|date:"d.m.Y" }}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="stats-section" data-aos="fade-up">
+            <div class="stat-card">
+                <div class="stat-number" data-count="1000">0</div>
+                <div class="stat-label">Ma'mun O'quvchi</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-count="98">0</div>
+                <div class="stat-label">Muvaffaqiyat Darajasi</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-count="50">0</div>
+                <div class="stat-label">Malakali O'qituvchi</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-count="5">0</div>
+                <div class="stat-label">Yillik Tajriba</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <div class="container">
+        <div class="contact-content">
+            <div class="contact-info" data-aos="fade-right">
+                <h2 class="section-title">Bog'laning</h2>
+                <p class="section-subtitle">Bepul konsultatsiya va sinov darsi uchun ro'yxatdan o'ting</p>
+                
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Manzil</h4>
+                            <p>Toshkent shahri, Yunusobod tumani</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <p>+998 90 123 45 67</p>
+                            <p>+998 71 234 56 78</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@internation.uz</p>
+                            <p>support@internation.uz</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Ish Vaqti</h4>
+                            <p>Dushanba - Shanba: 8:00 - 21:00</p>
+                            <p>Yakshanba: 9:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="contact-form-container" data-aos="fade-left">
+                <form id="contact-form" class="contact-form" method="POST">
+                    {% csrf_token %}
+                    <div class="form-group">
+                        <input type="text" name="name" class="form-input" placeholder="Ismingiz" required>
+                        <i class="fas fa-user form-icon"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" name="phone" class="form-input" placeholder="Telefon raqamingiz" required>
+                        <i class="fas fa-phone form-icon"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" name="email" class="form-input" placeholder="Email manzilingiz">
+                        <i class="fas fa-envelope form-icon"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select name="course_interest" class="form-input">
+                            <option value="">Qiziqgan kursingiz</option>
+                            <option value="beginner">Boshlang'ich kurs</option>
+                            <option value="intermediate">O'rta daraja</option>
+                            <option value="advanced">Yuqori daraja</option>
+                            <option value="ielts">IELTS tayyorgarlik</option>
+                        </select>
+                        <i class="fas fa-book form-icon"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea name="message" class="form-input textarea" placeholder="Xabaringiz..." rows="4"></textarea>
+                        <i class="fas fa-comment form-icon"></i>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">Xabarni Yuborish</span>
+                        <div class="btn-loader">
+                            <div class="loader"></div>
+                        </div>
+                    </button>
+                </form>
+                
+                <div class="form-success">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Xabaringiz Muvaffaqiyatli Yuborildi!</h3>
+                    <p>Tez orada siz bilan bog'lanamiz</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<div class="map-section">
+    <div class="map-container">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2998.093992534768!2d69.2792373153857!3d41.28551497927363!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b534175ed31%3A0x52a8f9d9414a2ad8!2sTashkent%2C%20Uzbekistan!5e0!3m2!1sen!2s!4v1645781234567!5m2!1sen!2s" 
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+</div>
+{% endblock %}

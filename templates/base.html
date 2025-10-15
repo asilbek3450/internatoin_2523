@@ -1,0 +1,81 @@
+<!-- templates/landing/base.html -->
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internation - Ingliz Tili O'quv Markazi</title>
+
+    <!-- CSS fayllar -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Internation</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Bosh Sahifa</a>
+                <a href="#about" class="nav-link">Biz Haqimizda</a>
+                <a href="#features" class="nav-link">Xususiyatlar</a>
+                <a href="#courses" class="nav-link">Kurslar</a>
+                <a href="#feedbacks" class="nav-link">Sharhlar</a>
+                <a href="#contact" class="nav-link">Bog'lanish</a>
+            </div>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Internation</h3>
+                <p>Ingliz tilini o'rganish uchun eng yaxshi markaz</p>
+            </div>
+            <div class="footer-section">
+                <h4>Aloqa</h4>
+                <p><i class="fas fa-phone"></i> +998 90 123 45 67</p>
+                <p><i class="fas fa-envelope"></i> info@internation.uz</p>
+                <p><i class="fas fa-map-marker-alt"></i> Toshkent shahri</p>
+            </div>
+            <div class="footer-section">
+                <h4>Ijtimoiy tarmoqlar</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Internation. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript fayllar -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="{% static 'main.js' %}"></script>
+</body>
+
+</html>
