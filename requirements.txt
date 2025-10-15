@@ -2,3 +2,4 @@ aiogram
 django
 requests
 Pillow
+gunicorn
